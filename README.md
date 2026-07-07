@@ -19,6 +19,6 @@ npm start
 
 Open http://localhost:3000 to play.
 
-## Notes
+## Note
 
 This was built as a practice project to work through move-validation logic manually. It doesn't include check/checkmate detection, castling, en passant, or pawn promotion yet.
